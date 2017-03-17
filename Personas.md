@@ -4,4 +4,4 @@
 
 ![Nick](https://i1.wp.com/fiteat2017.files.wordpress.com/2017/02/screen-shot-2017-02-08-at-21-07-17.png?ssl=1&w=450)
 
-![Nasha](https://fiteat2017.files.wordpress.com/2017/02/persona-nasha2.pdf)
+[Nasha personas](https://fiteat2017.files.wordpress.com/2017/02/persona-nasha2.pdf)
