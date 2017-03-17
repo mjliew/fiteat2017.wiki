@@ -1,0 +1,3 @@
+# Welcome to the fiteat2017 wiki!
+
+Nowadays, our everyday life runs so fast that we, perhaps, don’t even pay attention about how we consume food, how we prepare our meals for our loved ones....Even though, we have time for that, we may be uncertain about healthiness of our menu or lack of knowledge how to prepare it properly, accordingly to our lifestyle and wellness goals, which leads, in turn, to unhealthy eating habits, disorders or, even obesity. Therefore, our solution FitEat web-service would be the tailored eating program, which includes meal packages (collaboratively composed with nutritionists, chefs, fitness trainers) and the delivery to the spot, which is convenient to our customer.
