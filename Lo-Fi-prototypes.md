@@ -23,3 +23,12 @@ Notes:
 ![Notes (participant 3)](https://fiteat2017.files.wordpress.com/2017/03/img_20170309_100911-1.jpg?w=1700)
 
 After our prototype has been tested we've got several important insights from users about our service refinement. Firstly, it was related to visual representation, secondly with functionality - these are two issues in which our users were confused while interacted with. That's for sure that we have to deal among ourselves about overall service visual appearance as well as the information structure. Hence, after pitching our ideas between each other we would conduct another iteration of paper-prototype testing.
+
+
+----Next Iteration----
+The next version of the paper prototype has been created. I decided to make it interactive to show some transitions and functionality of our page.
+Paper-prototype done using InVision application. Added some interactivity and transition between screens.
+
+https://invis.io/V8AXIFORH#/224481050_MainPage-Animated
+
+_______(by Olga)_______
