@@ -16,6 +16,7 @@ https://drive.google.com/open?id=0B1j2EIn-T0msVlRrcDd3MWFhNzA
 TASK3. User has found the mealplan he/she would want to order and wants to register and fill out the profile.
 
 https://drive.google.com/open?id=0B1j2EIn-T0msazVzRVNBWk5fTkU
+
 Notes:
 ![notes (participant 2)](https://fiteat2017.files.wordpress.com/2017/03/img_20170309_100856-1.jpg?w=1700)
 
